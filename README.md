@@ -83,6 +83,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [PostHog](https://github.com/PostHog/posthog) | freemium | Web, Self-hosted | Combine product analytics, funnels, replay and feature flags in one platform. | Tool/game makers measuring in-product behavior | 2026-12-17 |
 | [Apache Superset](https://github.com/apache/superset) | open-source | Web, Self-hosted | Explore SQL data and build charts when spreadsheets stop scaling. | Data-heavy creators with a warehouse | 2026-12-17 |
 | [GoatCounter](https://www.goatcounter.com/) | open-source | Web, Self-hosted | Count pageviews and referrers with a lightweight, privacy-friendly analytics tool, hosted free for reasonable use or self-hosted. | Indie creators who want simple traffic stats without tracking visitors | 2026-12-21 |
+| [B2B Influencers](https://b2binfluencer.marketing/for-creators/) | freemium | Web | Compare published asking prices and find brands that work with creators covering the same topics. | Newsletter writers and podcasters preparing a sponsorship proposal | 2026-12-21 |
 
 ### Agent skills
 

@@ -51,6 +51,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | open-source | CLI, MCP | Trim supplied gameplay or product-demo footage, add captions and render a reviewable MP4 from an editable project folder. | Indie creators who already use a coding agent | 2026-12-21 |
 | [YouTube Transcript Export](https://microsoftedge.microsoft.com/addons/detail/glplffbabkidmgboinalcdjelenheall) | unknown | Microsoft Edge | Save a YouTube video's existing caption track as a local TXT, Markdown, SRT or VTT file from the browser; it does not transcribe audio when no captions exist. | Creators who need existing captions as a file for notes, quotes or editing | 2026-12-22 |
 | [CueBento](https://a88132100.github.io/RowReceipt/cuebento/) | freemium | Web | Turn SRT or WebVTT cues into a transparent MOV overlay plus a separate WAV of timed sound effects for an editing timeline; free exports are limited, a paid edition raises the limits. | Short-form editors comfortable with a Traditional Chinese interface | 2026-12-22 |
+| [SpokesX Video Transcript & SRT/VTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) | free | Web | Converts SRT and WebVTT bidirectionally, shifts cue timestamps in milliseconds, extracts crawlable HTML transcripts, and plans WCAG 2.2 audio-description gaps locally in the browser. | Indie creators and video teams converting SRT/WebVTT captions and planning WCAG 2.2 audio descriptions | 2026-12-22 |
 
 ### Write novels
 

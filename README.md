@@ -61,6 +61,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [bibisco](https://bibisco.com) | freemium | Windows, macOS, Linux | Plan characters, scenes and storylines with guided interview questions. | Character-driven fiction writers | 2026-12-17 |
 | [Zettlr](https://zettlr.com) | open-source | Windows, macOS, Linux | Write long Markdown manuscripts with citations and Pandoc export. | Research-heavy authors and academics | 2026-12-17 |
 | [Pandoc](https://pandoc.org) | open-source | Windows, macOS, Linux | Convert manuscripts between Markdown, DOCX, EPUB, HTML and PDF in one command. | Authors publishing in multiple formats | 2026-12-17 |
+| [Quarry](https://thestoryshack.com/writer/novel-writing-software/) | freemium | Web | Check character details beside a scene while drafting a novel, then export the manuscript to Word. | Fiction writers | 2026-12-22 |
 
 ### Publish & distribute
 

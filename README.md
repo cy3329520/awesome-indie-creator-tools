@@ -49,6 +49,8 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [auto-editor](https://github.com/WyattBlue/auto-editor) | open-source | Windows, macOS, Linux | Automatically cuts silent or static sections by audio loudness/motion (Unlicense, public domain); exports timelines for Premiere Pro, DaVinci Resolve, Shotcut and Kdenlive | Video creators who want silence/dead-air removed automatically before manual editing | 2026-12-20 |
 | [Vibe](https://github.com/thewh1teagle/vibe) | open-source | Windows, macOS, Linux | Local offline transcription with Whisper-family models (MIT); exports SRT/VTT/TXT/DOCX with speaker diarization, no account or upload | Creators who need offline transcripts/subtitles without uploading audio | 2026-12-20 |
 | [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | open-source | CLI, MCP | Trim supplied gameplay or product-demo footage, add captions and render a reviewable MP4 from an editable project folder. | Indie creators who already use a coding agent | 2026-12-21 |
+| [YouTube Transcript Export](https://microsoftedge.microsoft.com/addons/detail/glplffbabkidmgboinalcdjelenheall) | unknown | Microsoft Edge | Save a YouTube video's existing caption track as a local TXT, Markdown, SRT or VTT file from the browser; it does not transcribe audio when no captions exist. | Creators who need existing captions as a file for notes, quotes or editing | 2026-12-22 |
+| [CueBento](https://a88132100.github.io/RowReceipt/cuebento/) | freemium | Web | Turn SRT or WebVTT cues into a transparent MOV overlay plus a separate WAV of timed sound effects for an editing timeline; free exports are limited, a paid edition raises the limits. | Short-form editors comfortable with a Traditional Chinese interface | 2026-12-22 |
 
 ### Write novels
 
@@ -83,6 +85,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [PostHog](https://github.com/PostHog/posthog) | freemium | Web, Self-hosted | Combine product analytics, funnels, replay and feature flags in one platform. | Tool/game makers measuring in-product behavior | 2026-12-17 |
 | [Apache Superset](https://github.com/apache/superset) | open-source | Web, Self-hosted | Explore SQL data and build charts when spreadsheets stop scaling. | Data-heavy creators with a warehouse | 2026-12-17 |
 | [GoatCounter](https://www.goatcounter.com/) | open-source | Web, Self-hosted | Count pageviews and referrers with a lightweight, privacy-friendly analytics tool, hosted free for reasonable use or self-hosted. | Indie creators who want simple traffic stats without tracking visitors | 2026-12-21 |
+| [B2B Influencers](https://b2binfluencer.marketing/for-creators/) | freemium | Web | Research brands that sponsor creators in your niche and compare published sponsorship asking prices before pitching. | Newsletter writers and podcasters preparing a sponsorship proposal | 2026-12-22 |
 
 ### Agent skills
 

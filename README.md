@@ -51,6 +51,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | open-source | CLI, MCP | Trim supplied gameplay or product-demo footage, add captions and render a reviewable MP4 from an editable project folder. | Indie creators who already use a coding agent | 2026-12-21 |
 | [YouTube Transcript Export](https://microsoftedge.microsoft.com/addons/detail/glplffbabkidmgboinalcdjelenheall) | unknown | Microsoft Edge | Save a YouTube video's existing caption track as a local TXT, Markdown, SRT or VTT file from the browser; it does not transcribe audio when no captions exist. | Creators who need existing captions as a file for notes, quotes or editing | 2026-12-22 |
 | [CueBento](https://a88132100.github.io/RowReceipt/cuebento/) | freemium | Web | Turn SRT or WebVTT cues into a transparent MOV overlay plus a separate WAV of timed sound effects for an editing timeline; free exports are limited, a paid edition raises the limits. | Short-form editors comfortable with a Traditional Chinese interface | 2026-12-22 |
+| [SpokesX Video Transcript & SRT/VTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) | free | Web | Convert between SRT and WebVTT, auto-time plain scripts, shift cue timestamps and plan audio-description gaps, running locally in the browser; listed under the site's free tools (the separate AI video studio is paid). | Video editors and accessibility producers who need caption files converted or checked | 2026-12-23 |
 
 ### Write novels
 
@@ -61,6 +62,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [bibisco](https://bibisco.com) | freemium | Windows, macOS, Linux | Plan characters, scenes and storylines with guided interview questions. | Character-driven fiction writers | 2026-12-17 |
 | [Zettlr](https://zettlr.com) | open-source | Windows, macOS, Linux | Write long Markdown manuscripts with citations and Pandoc export. | Research-heavy authors and academics | 2026-12-17 |
 | [Pandoc](https://pandoc.org) | open-source | Windows, macOS, Linux | Convert manuscripts between Markdown, DOCX, EPUB, HTML and PDF in one command. | Authors publishing in multiple formats | 2026-12-17 |
+| [Quarry](https://thestoryshack.com/writer/novel-writing-software/) | freemium | Web | Draft a novel chapter by chapter with character and place profiles in a quick-reference panel beside the scene; free access with allowances, Premium $5/month or $25/year for more capacity (official page). | Novelists who draft in chapters and keep character and place notes | 2026-12-23 |
 
 ### Publish & distribute
 
@@ -74,6 +76,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [Y8](https://developer.y8.com) | revenue-share | Web | List browser games on a long-running portal with ad revenue share. | Casual game developers diversifying portals | 2026-12-17 |
 | [FairValid](https://fairvalid.com/) | freemium | Web, REST API, MCP | Check creator mailing-list addresses before exporting an email campaign while preserving each original CSV row. | Independent creators preparing subscriber lists | 2026-12-19 |
 | [IAP Screenshot Check](https://iapscreenshot.com/) | free | Web | Validate App Store Connect in-app purchase review screenshot dimensions client-side before submission without uploading files. | iOS app & game developers preparing App Store IAP submissions | 2026-12-21 |
+| [TrimGuard KDP](https://trimguard.deepfundai.com/) | freemium | Web | Preflight and losslessly fix a KDP interior PDF locally in the browser, with a free full-book check, first 5 repaired pages and a 300 DPI cover spine template; full export is $9.90 for 3 books or $29 lifetime (official page). | Self-publishers preparing print interiors and covers for Amazon KDP | 2026-12-23 |
 
 ### Data & ledgers
 

@@ -74,6 +74,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [Y8](https://developer.y8.com) | revenue-share | Web | List browser games on a long-running portal with ad revenue share. | Casual game developers diversifying portals | 2026-12-17 |
 | [FairValid](https://fairvalid.com/) | freemium | Web, REST API, MCP | Check creator mailing-list addresses before exporting an email campaign while preserving each original CSV row. | Independent creators preparing subscriber lists | 2026-12-19 |
 | [IAP Screenshot Check](https://iapscreenshot.com/) | free | Web | Validate App Store Connect in-app purchase review screenshot dimensions client-side before submission without uploading files. | iOS app & game developers preparing App Store IAP submissions | 2026-12-21 |
+| [TrimGuard KDP](https://trimguard.deepfundai.com/) | freemium | Web | Inspect paperback interior PDF trim size, three-edge bleed, mirrored gutters, and live element margins locally in the browser and repair geometry losslessly; full-book preflight and first 5 repaired pages are free, full-book export is paid. | Self-published authors preparing paperback interior PDFs | 2026-12-23 |
 
 ### Data & ledgers
 

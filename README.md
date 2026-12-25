@@ -81,6 +81,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [IAP Screenshot Check](https://iapscreenshot.com/) | free | Web | Validate App Store Connect in-app purchase review screenshot dimensions client-side before submission without uploading files. | iOS app & game developers preparing App Store IAP submissions | 2026-12-21 |
 | [TrimGuard KDP](https://trimguard.deepfundai.com/) | freemium | Web | Preflight and losslessly fix a KDP interior PDF locally in the browser, with a free full-book check, first 5 repaired pages and a 300 DPI cover spine template; full export is $9.90 for 3 books or $29 lifetime (official page). | Self-publishers preparing print interiors and covers for Amazon KDP | 2026-12-23 |
 | [Maestro LinkedIn Ad Mockup Generator](https://maestrogtm.com/linkedin-ad-mockup/) | free | Web | Preview a single-image LinkedIn ad in desktop and mobile layouts and export PNG mockups locally in the browser; free, no LinkedIn Ads account or payment needed, and the preview is an estimate, not official Campaign Manager rendering (official page). | Creators showing a sponsor how a LinkedIn ad will look before approval | 2026-12-25 |
+| [SameRound](https://sameroundgames.com/for-creators/) | free | Web | List no-download multiplayer or daily browser games in a human-verified catalog without SDK integration or revenue share. | Indie web game developers seeking direct outbound discovery traffic | 2026-12-26 |
 
 ### Data & ledgers
 

@@ -29,6 +29,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [PlayCanvas](https://playcanvas.com) | freemium | Web | Edit and publish 3D web games from a browser-based editor. | Teams that want cloud editing for 3D web projects | 2026-12-17 |
 | [Construct](https://www.construct.net/) | freemium | Web | Prototype 2D games quickly with event sheets in the browser. | Non-programmers and rapid prototypers | 2026-12-17 |
 | [LDtk](https://ldtk.io/) | open-source | Windows, macOS, Linux | Design 2D levels with auto-tiling and typed entities, then export JSON/PNG for your engine. | 2D indie devs making platformer or top-down games | 2026-12-21 |
+| [Motion Port](https://lz020316.github.io/motion-port/) | open-source | Web | Convert a Rive state machine into a single JSON GDevelop extension so switches can be toggled from event actions; free in the browser, MIT-licensed, exporter supports top-level inputs (official site and repo). | GDevelop creators who want Rive state-machine animation without writing animation code | 2026-12-25 |
 
 ### Video & captions
 
@@ -53,6 +54,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [CueBento](https://a88132100.github.io/RowReceipt/cuebento/) | freemium | Web | Turn SRT or WebVTT cues into a transparent MOV overlay plus a separate WAV of timed sound effects for an editing timeline; free exports are limited, a paid edition raises the limits. | Short-form editors comfortable with a Traditional Chinese interface | 2026-12-22 |
 | [SpokesX Video Transcript & SRT/VTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) | free | Web | Convert between SRT and WebVTT, auto-time plain scripts, shift cue timestamps and plan audio-description gaps, running locally in the browser; listed under the site's free tools (the separate AI video studio is paid). | Video editors and accessibility producers who need caption files converted or checked | 2026-12-23 |
 | [FrameSafeKit](https://framesafekit.com/) | free | Web | Preview 2026 TikTok/Reels/Shorts safe zones locally in the browser, download transparent PNG overlay guides for the editing timeline, plus thumbnail preview, bitrate and script-reading-time calculators; free, no signup, footage never uploaded (official site). | Short-form creators framing TikTok/Reels/Shorts so captions and graphics avoid platform UI | 2026-12-24 |
+| [VidTidy](https://vidtidy.cn/) | freemium | Web | AI-erase burned-in subtitles or boxed regions from uploaded video, extract spoken transcripts and restore quality in the browser; new accounts get 50 free credits, subtitle removal then costs 60 credits/minute (1 credit approx CNY 0.01, official site). | Creators cleaning up their own recorded video before re-editing or reposting | 2026-12-25 |
 
 ### Write novels
 
@@ -78,6 +80,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [FairValid](https://fairvalid.com/) | freemium | Web, REST API, MCP | Check creator mailing-list addresses before exporting an email campaign while preserving each original CSV row. | Independent creators preparing subscriber lists | 2026-12-19 |
 | [IAP Screenshot Check](https://iapscreenshot.com/) | free | Web | Validate App Store Connect in-app purchase review screenshot dimensions client-side before submission without uploading files. | iOS app & game developers preparing App Store IAP submissions | 2026-12-21 |
 | [TrimGuard KDP](https://trimguard.deepfundai.com/) | freemium | Web | Preflight and losslessly fix a KDP interior PDF locally in the browser, with a free full-book check, first 5 repaired pages and a 300 DPI cover spine template; full export is $9.90 for 3 books or $29 lifetime (official page). | Self-publishers preparing print interiors and covers for Amazon KDP | 2026-12-23 |
+| [Maestro LinkedIn Ad Mockup Generator](https://maestrogtm.com/linkedin-ad-mockup/) | free | Web | Preview a single-image LinkedIn ad in desktop and mobile layouts and export PNG mockups locally in the browser; free, no LinkedIn Ads account or payment needed, and the preview is an estimate, not official Campaign Manager rendering (official page). | Creators showing a sponsor how a LinkedIn ad will look before approval | 2026-12-25 |
 
 ### Data & ledgers
 

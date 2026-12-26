@@ -105,6 +105,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | open-source | Codex, Claude Code, Cursor | Apply React and web-design best practices through agent skills. | Frontend developers using agents | 2026-12-17 |
 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | open-source | Codex, Claude Code, Cursor | Install a large all-in-one agent harness and skill toolbox at once. | Power users who want everything pre-wired | 2026-12-17 |
 | [Maestro Video Skill](https://github.com/AceDataCloud/Skills/tree/main/skills/maestro-video) | paid | Claude Code, Codex | Turn a brief and approved reference media into a captioned draft and revise the same production by task ID. | Independent creators producing narrated video drafts from a brief | 2026-12-21 |
+| [MartLLM plugin for Claude](https://github.com/AL-Global-Org/martllm-claude-plugin) | paid | Claude Code, Claude Desktop, claude.ai | Generate pictures, videos, voice-overs, music and 3D models from a Claude session on one prepaid account; each request's price is shown before it runs and failed requests are not billed, and model prices can be read with no account (official repo README). | Indie creators generating pictures, video, voice-overs and music inside Claude sessions | 2026-12-26 |
 <!-- TOOLS:END -->
 
 ## Our projects

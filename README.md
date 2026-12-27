@@ -82,6 +82,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [TrimGuard KDP](https://trimguard.deepfundai.com/) | freemium | Web | Preflight and losslessly fix a KDP interior PDF locally in the browser, with a free full-book check, first 5 repaired pages and a 300 DPI cover spine template; full export is $9.90 for 3 books or $29 lifetime (official page). | Self-publishers preparing print interiors and covers for Amazon KDP | 2026-12-23 |
 | [Maestro LinkedIn Ad Mockup Generator](https://maestrogtm.com/linkedin-ad-mockup/) | free | Web | Preview a single-image LinkedIn ad in desktop and mobile layouts and export PNG mockups locally in the browser; free, no LinkedIn Ads account or payment needed, and the preview is an estimate, not official Campaign Manager rendering (official page). | Creators showing a sponsor how a LinkedIn ad will look before approval | 2026-12-25 |
 | [Etsy Fee Calculator](https://etsy-fee-calculator-six.vercel.app/) | free | Web | Break down every Etsy fee line by line (listing, transaction, payment processing, Offsite Ads) and see what a sale actually leaves, free with no sign-up (official page; submitted in PR #21 by its builder, disclosed). | Indie sellers pricing handmade or digital goods on Etsy | 2026-12-27 |
+| [Sofia](https://www.sofia-post.com/en) | freemium | Web, WhatsApp | Turn a product photo into editable captions for several networks and schedule them without switching between social apps. | Independent creators managing social posts from a phone | 2026-12-27 |
 
 ### Data & ledgers
 

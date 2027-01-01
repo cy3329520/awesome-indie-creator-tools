@@ -60,6 +60,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [FrameSafeKit](https://framesafekit.com/) | free | Web | Preview 2026 TikTok/Reels/Shorts safe zones locally in the browser, download transparent PNG overlay guides for the editing timeline, plus thumbnail preview, bitrate and script-reading-time calculators; free, no signup, footage never uploaded (official site). | Short-form creators framing TikTok/Reels/Shorts so captions and graphics avoid platform UI | 2026-12-24 |
 | [VidTidy](https://vidtidy.cn/) | freemium | Web | AI-erase burned-in subtitles or boxed regions from uploaded video, extract spoken transcripts and restore quality in the browser; new accounts get 50 free credits, subtitle removal then costs 60 credits/minute (1 credit approx CNY 0.01, official site). | Creators cleaning up their own recorded video before re-editing or reposting | 2026-12-25 |
 | [ImgAI Video Scene Detection](https://imgai.ai/video-scene-detection) | free | Web | Find cuts in a short video locally in the browser (no upload or sign-in, up to 120 s / 150 MB), compare the opening three seconds with the full edit, check the waveform and save a timed storyboard JPG/CSV for the next shoot (official page). | Short-video creators checking pacing and planning a reshoot | 2026-12-30 |
+| [ExactGIF](https://exactgif.com/) | free | Web | Fit a gameplay clip into a GIF attachment limit while keeping the width fixed so interface text stays readable. | Indie developers sharing gameplay in release notes | 2027-01-01 |
 
 ### Write novels
 

@@ -61,6 +61,7 @@ A tool is listed only if it: actually works today; has an official site or repos
 | [VidTidy](https://vidtidy.cn/) | freemium | Web | AI-erase burned-in subtitles or boxed regions from uploaded video, extract spoken transcripts and restore quality in the browser; new accounts get 50 free credits, subtitle removal then costs 60 credits/minute (1 credit approx CNY 0.01, official site). | Creators cleaning up their own recorded video before re-editing or reposting | 2026-12-25 |
 | [ImgAI Video Scene Detection](https://imgai.ai/video-scene-detection) | free | Web | Find cuts in a short video locally in the browser (no upload or sign-in, up to 120 s / 150 MB), compare the opening three seconds with the full edit, check the waveform and save a timed storyboard JPG/CSV for the next shoot (official page). | Short-video creators checking pacing and planning a reshoot | 2026-12-30 |
 | [ExactGIF](https://exactgif.com/) | free | Web | Convert video to a GIF under a set KB/MB size limit while locking width, frame rate or colors; runs in the browser with no uploads or sign-up, inputs up to 2 GB (official editor page). | Creators fitting gameplay clips into GIF attachment size limits | 2027-01-02 |
+| [GenPlenty](https://genplenty.com/) | paid | Web | Turn one illustration into a short camera move without drawing intermediate frames. | Creators making short clips from still artwork | 2027-01-02 |
 
 ### Write novels
 
